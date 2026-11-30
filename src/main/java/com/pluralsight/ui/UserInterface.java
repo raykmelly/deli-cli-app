@@ -1,11 +1,16 @@
 package com.pluralsight.ui;
 
+import com.pluralsight.models.Order;
+import com.pluralsight.models.OrderItem;
+
+import java.util.ArrayList;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class UserInterface {
     // Properties
     private final Scanner scanner;
+    private final Order order = new Order();
 
     // Constructor
     public UserInterface(Scanner scanner) {
@@ -43,8 +48,20 @@ public class UserInterface {
     public void orderScreen(){
         // Prompt user for choice & display current items ordered
         System.out.println("\n[ORDER SCREEN]");
-        // TO DO: Make a loop to show everything currently in order or display "None"
-        System.out.println("Current items ordered:\nNone");
+
+        // Display everything currently in order or display "None"
+        System.out.println("Current items ordered:");
+
+        ArrayList<OrderItem> items = order.getItems();
+        if (items.isEmpty()) {
+            System.out.println("None");
+        } else {
+            for (OrderItem item : items) {
+                String itemString = item.getDescription() + "\n" +
+                        String.format("    $%.2f\n", item.getPrice());
+                System.out.println(itemString);
+            }
+        }
 
         System.out.println("Choose one of the following options");
         System.out.println("1.) Add sandwich");

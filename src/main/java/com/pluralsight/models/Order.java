@@ -14,7 +14,7 @@ public class Order{
     // Constructor
     public Order() {
         this.orderTime = LocalDateTime.now();
-        this.items = new ArrayList<>();
+        this.items = new ArrayList<OrderItem>();
     }
 
     // Methods
@@ -34,7 +34,7 @@ public class Order{
 
     public boolean canCheckout() {
         // Make sure there are items in the arraylist
-        return items.size() > 0;
+        return !items.isEmpty();
     }
 
     public String getReceiptText(){
@@ -55,5 +55,9 @@ public class Order{
     public LocalDateTime getOrderTime() {
         // Get the order time for ReceiptWriter.java
         return orderTime;
+    }
+
+    public ArrayList<OrderItem> getItems() {
+        return items;
     }
 }
