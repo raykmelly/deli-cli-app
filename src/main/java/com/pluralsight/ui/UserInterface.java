@@ -15,10 +15,10 @@ public class UserInterface {
     // Methods
     public void homeScreen(){
         // Prompt user for choice
-        System.out.println("[HOME SCREEN]");
+        System.out.println("\n[HOME SCREEN]");
         System.out.println("Choose one of the following options");
         System.out.println("1.) Order");
-        System.out.println("2.) Exit");
+        System.out.println("0.) Exit");
 
         // Route choice to the possible outcomes and error catch
         int choice;
@@ -51,6 +51,12 @@ public class UserInterface {
         // 4.) Checkout
         // 0.) Cancel order
         // -> Enter choice:
+
+        // Prompt user for choice & display current items ordered
+        System.out.println("\n[ORDER SCREEN]");
+        System.out.println("Choose one of the following options");
+        System.out.println("1.) Add sandwich");
+        System.out.println("2.) Add drink");
     }
 
     public static void addSandwich(){
