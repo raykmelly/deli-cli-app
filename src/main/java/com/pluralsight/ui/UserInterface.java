@@ -40,7 +40,7 @@ public class UserInterface {
         }
 }
 
-    public static void orderScreen(){
+    public void orderScreen(){
         // [ORDER SCREEN]
         // Current items ordered:
         // (Display items in Order.java class OR "None")
@@ -54,12 +54,55 @@ public class UserInterface {
 
         // Prompt user for choice & display current items ordered
         System.out.println("\n[ORDER SCREEN]");
+        // TO DO: Make a loop to show everything currently in order or display "None"
+        System.out.println("Current items ordered:\nNone");
         System.out.println("Choose one of the following options");
         System.out.println("1.) Add sandwich");
         System.out.println("2.) Add drink");
+        System.out.println("3.) Add chips");
+        System.out.println("4.) Checkout");
+        System.out.println("0.) Cancel order");
+
+        // Route choice to the possible outcomes and error catch
+        int choice;
+        while (true) {
+            System.out.print("-> Enter choice: ");
+            try {
+                choice = scanner.nextInt();
+                scanner.nextLine();
+                break;
+            } catch (InputMismatchException e) {
+                System.out.println("Error: Invalid input, enter a number");
+                scanner.nextLine();
+            }
+        }
+
+        switch (choice){
+            case 1 -> addSandwich();
+            case 2 -> addDrink();
+            case 3 -> addChips();
+            case 4 -> checkout();
+            case 0 -> cancelOrder();
+        }
     }
 
-    public static void addSandwich(){
+    public void addSandwich(){
+        //
+    }
+
+    public void addDrink(){
+        //
+    }
+
+    public void addChips(){
+        //
+    }
+
+    public void checkout(){
+        //
+    }
+
+    public void cancelOrder(){
         //
     }
 
