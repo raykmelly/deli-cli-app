@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Created Order.java and OrderItem.java. Can now create an Order object and can move on to creating items to order from the menu.">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Order.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
@@ -83,7 +83,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796066453454</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty">
+      <created>1796067186212</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796067186212</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -92,6 +99,8 @@
     <MESSAGE value="Started on orderScreen();" />
     <MESSAGE value="Finished rough draft of orderScreen(); and the methods the prompt routes to.&#10;&#10;Missing:&#10;- Order.java class to print out all current items" />
     <MESSAGE value="Created Order.java and OrderItem.java. Can now create an Order object and can move on to creating items to order from the menu." />
-    <option name="LAST_COMMIT_MESSAGE" value="Created Order.java and OrderItem.java. Can now create an Order object and can move on to creating items to order from the menu." />
+    <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price" />
+    <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty" />
   </component>
 </project>

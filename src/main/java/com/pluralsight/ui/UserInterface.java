@@ -110,7 +110,10 @@ public class UserInterface {
     }
 
     public void cancelOrder(){
-        //
+        // Delete order and go back to home screen
+        System.out.println("\nMessage: Order canceled");
+        order.cancelOrder();
+        homeScreen();
     }
 
 }

@@ -23,6 +23,10 @@ public class Order{
         items.add(item);
     }
 
+    public void cancelOrder(){
+        items.clear();
+    }
+
     public BigDecimal getTotal() {
         // Loop through all items in order and add the price together
         BigDecimal total = new BigDecimal("0");
