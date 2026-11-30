@@ -41,21 +41,11 @@ public class UserInterface {
 }
 
     public void orderScreen(){
-        // [ORDER SCREEN]
-        // Current items ordered:
-        // (Display items in Order.java class OR "None")
-        // Choose one of the following options
-        // 1.) Add sandwich
-        // 2.) Add drink
-        // 3.) Add chips
-        // 4.) Checkout
-        // 0.) Cancel order
-        // -> Enter choice:
-
         // Prompt user for choice & display current items ordered
         System.out.println("\n[ORDER SCREEN]");
         // TO DO: Make a loop to show everything currently in order or display "None"
         System.out.println("Current items ordered:\nNone");
+
         System.out.println("Choose one of the following options");
         System.out.println("1.) Add sandwich");
         System.out.println("2.) Add drink");

@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Started on orderScreen();">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Finished rough draft of orderScreen(); and the methods the prompt routes to.&#10;&#10;Missing:&#10;- Order.java class to print out all current items">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Order.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/OrderItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/OrderItem.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -68,13 +70,21 @@
       <option name="project" value="LOCAL" />
       <updated>1796063179615</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Finished rough draft of orderScreen(); and the methods the prompt routes to.&#10;&#10;Missing:&#10;- Order.java class to print out all current items">
+      <created>1796064565293</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796064565293</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Created packages to store all the classes and interfaces needed for the project. Made the classes and interfaces." />
     <MESSAGE value="Created UserInterface.java class. Made the constructor and homeScreen(); method logic. Planned order screen. Made Program.java run the loop." />
     <MESSAGE value="Started on orderScreen();" />
-    <option name="LAST_COMMIT_MESSAGE" value="Started on orderScreen();" />
+    <MESSAGE value="Finished rough draft of orderScreen(); and the methods the prompt routes to.&#10;&#10;Missing:&#10;- Order.java class to print out all current items" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished rough draft of orderScreen(); and the methods the prompt routes to.&#10;&#10;Missing:&#10;- Order.java class to print out all current items" />
   </component>
 </project>
