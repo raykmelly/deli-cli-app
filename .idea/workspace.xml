@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Finished cancelOrder(); method">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Order.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -90,7 +89,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796067186212</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Finished cancelOrder(); method">
+      <created>1796068547293</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796068547293</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -101,6 +107,7 @@
     <MESSAGE value="Created Order.java and OrderItem.java. Can now create an Order object and can move on to creating items to order from the menu." />
     <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price" />
     <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty" />
+    <MESSAGE value="Finished cancelOrder(); method" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished cancelOrder(); method" />
   </component>
 </project>

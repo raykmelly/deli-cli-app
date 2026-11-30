@@ -24,6 +24,7 @@ public class Order{
     }
 
     public void cancelOrder(){
+        // Clear all items in the order
         items.clear();
     }
 
