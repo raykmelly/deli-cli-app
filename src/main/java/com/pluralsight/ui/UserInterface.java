@@ -1,11 +1,10 @@
 package com.pluralsight.ui;
 
+import com.pluralsight.enums.BreadType;
 import com.pluralsight.models.Order;
 import com.pluralsight.models.OrderItem;
 
-import java.util.ArrayList;
-import java.util.InputMismatchException;
-import java.util.Scanner;
+import java.util.*;
 
 public class UserInterface {
     // Properties
@@ -94,7 +93,23 @@ public class UserInterface {
     }
 
     public void addSandwich(){
-        //
+        // Prompt user for the bread type of the sandwich
+        System.out.println("\n[ADD SANDWICH]");
+        System.out.println("What bread do you want? " + Arrays.toString(BreadType.values()));
+
+        // Route choice to the possible outcomes and error catch
+        BreadType bread = null;
+        while (bread == null) {
+            System.out.print("-> Enter choice: ");
+            String choice = scanner.nextLine().trim().toUpperCase();   // enum names are uppercase
+            try {
+                bread = BreadType.valueOf(choice);
+            } catch (IllegalArgumentException e) {
+                System.out.println("Error: choose one of " + Arrays.toString(BreadType.values()));
+            }
+        }
+
+
     }
 
     public void addDrink(){
