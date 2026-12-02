@@ -1,17 +1,20 @@
 package com.pluralsight.models;
 
+import com.pluralsight.enums.BreadType;
+import com.pluralsight.enums.SandwichSize;
+
 import java.math.BigDecimal;
 import java.util.ArrayList;
 
 public class Sandwich implements OrderItem{
     // Parameters
-    private int size;
-    private String breadType;
+    private SandwichSize size;
+    private BreadType breadType;
     private ArrayList<Topping> toppings;
     private boolean toasted;
 
     // Constructor
-    public Sandwich(int size, String breadType) {
+    public Sandwich(SandwichSize size, BreadType breadType) {
         this.size = size;
         this.breadType = breadType;
         this.toppings = new ArrayList<Topping>();
