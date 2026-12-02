@@ -5,6 +5,7 @@ public enum DrinkSize {
 
     @Override
     public String toString() {
-        return name().toLowerCase();     // prints "small"
+        // prints "small"
+        return name().toLowerCase();
     }
 }

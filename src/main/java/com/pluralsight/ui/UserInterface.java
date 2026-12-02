@@ -114,7 +114,7 @@ public class UserInterface {
         // Prompt user for sandwich size
         System.out.println("What size do you want your sandwich? " + Arrays.toString(SandwichSize.values()));
 
-        // Route choice to the possible outcomes and error catch
+        // Get the sandwich size
         SandwichSize size = null;
         while (size == null) {
             System.out.print("-> Enter choice: ");
@@ -135,6 +135,8 @@ public class UserInterface {
                 System.out.println("Error: pick a correct size: (4\" or 4)");
             }
         }
+
+        // Prompt for adding toppings
 
 
     }

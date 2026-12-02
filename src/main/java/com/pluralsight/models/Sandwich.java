@@ -14,18 +14,14 @@ public class Sandwich implements OrderItem{
     private boolean toasted;
 
     // Constructor
-    public Sandwich(SandwichSize size, BreadType breadType) {
+    public Sandwich(SandwichSize size, BreadType breadType, ArrayList<Topping> toppings, boolean toasted) {
         this.size = size;
         this.breadType = breadType;
-        this.toppings = new ArrayList<Topping>();
-        this.toasted = false;
+        this.toppings = toppings;
+        this.toasted = toasted;
     }
 
     // Methods
-    public void addTopping(Topping topping) {
-        toppings.add(topping);
-    }
-
     @Override
     public BigDecimal getPrice() {
         return null;
@@ -36,8 +32,4 @@ public class Sandwich implements OrderItem{
         return null;
     }
 
-    // Getters and setters
-    public void setToasted(boolean toasted) {
-        this.toasted = toasted;
-    }
 }

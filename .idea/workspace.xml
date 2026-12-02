@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made the sandwich size picker">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/enums/DrinkSize.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/enums/DrinkSize.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -125,7 +125,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796229130226</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Made the sandwich size picker">
+      <created>1796230474099</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796230474099</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -139,6 +146,7 @@
     <MESSAGE value="Finished cancelOrder(); method" />
     <MESSAGE value="Made Sandwich.java class (unfinished + untested). Started on the addSandwich(); method. Began learning about Enums for best practices. Made &quot;BreadType&quot; enum and new package." />
     <MESSAGE value="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)" />
-    <option name="LAST_COMMIT_MESSAGE" value="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)" />
+    <MESSAGE value="Made the sandwich size picker" />
+    <option name="LAST_COMMIT_MESSAGE" value="Made the sandwich size picker" />
   </component>
 </project>
