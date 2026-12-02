@@ -1,6 +1,7 @@
 package com.pluralsight.ui;
 
 import com.pluralsight.enums.BreadType;
+import com.pluralsight.enums.SandwichSize;
 import com.pluralsight.models.Order;
 import com.pluralsight.models.OrderItem;
 
@@ -93,8 +94,9 @@ public class UserInterface {
     }
 
     public void addSandwich(){
-        // Prompt user for the bread type of the sandwich
         System.out.println("\n[ADD SANDWICH]");
+
+        // Prompt user for the bread type of the sandwich
         System.out.println("What bread do you want? " + Arrays.toString(BreadType.values()));
 
         // Route choice to the possible outcomes and error catch
@@ -106,6 +108,31 @@ public class UserInterface {
                 bread = BreadType.valueOf(choice);
             } catch (IllegalArgumentException e) {
                 System.out.println("Error: choose one of " + Arrays.toString(BreadType.values()));
+            }
+        }
+
+        // Prompt user for sandwich size
+        System.out.println("What size do you want your sandwich? " + Arrays.toString(SandwichSize.values()));
+
+        // Route choice to the possible outcomes and error catch
+        SandwichSize size = null;
+        while (size == null) {
+            System.out.print("-> Enter choice: ");
+            // Trim the text
+            String choice = scanner.nextLine().trim();
+            // Replace the quote for inches with nothing
+            choice = choice.replace("\"","");
+            // Get the raw number (inches you picked)
+            int inches = Integer.parseInt(choice);
+            // Find the sandwich size constant with the same picked value
+            for (SandwichSize sandwichSize : SandwichSize.values()) {
+                if (sandwichSize.getInches() == inches) {
+                    size = sandwichSize;
+                }
+            }
+            // Catch errors
+            if (size == null) {
+                System.out.println("Error: pick a correct size: (4\" or 4)");
             }
         }
 
