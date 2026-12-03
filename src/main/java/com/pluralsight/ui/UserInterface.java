@@ -14,6 +14,13 @@ public class UserInterface {
     private final Scanner scanner;
     private final Order order = new Order();
 
+    // Menu data
+    private static final String[] MEATS = {"steak", "ham", "salami", "roast beef", "chicken", "bacon"};
+    private static final String[] CHEESES = {"american", "provolone", "cheddar", "swiss"};
+    private static final String[] REGULAR_TOPPINGS = {"lettuce", "peppers", "onions", "tomatoes", "jalapeños", "cucumbers", "pickles", "guacamole", "mushrooms"};
+    private static final String[] SAUCES = {"mayo", "mustard", "ketchup", "italian", "thousand island", "vinaigrette"};
+    private static final String[] SIDES = {"au jus", "sauce"};
+
     // Constructor
     public UserInterface(Scanner scanner) {
         this.scanner = scanner;

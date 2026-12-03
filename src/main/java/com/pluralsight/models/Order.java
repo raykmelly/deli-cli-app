@@ -11,13 +11,6 @@ public class Order{
     private final LocalDateTime orderTime;
     private final ArrayList<OrderItem> items;
 
-    // Menu data
-    private static final String[] MEATS = {"steak", "ham", "salami", "roast beef", "chicken", "bacon"};
-    private static final String[] CHEESES = {"american", "provolone", "cheddar", "swiss"};
-    private static final String[] REGULAR_TOPPINGS = {"lettuce", "peppers", "onions", "tomatoes", "jalapeños", "cucumbers", "pickles", "guacamole", "mushrooms"};
-    private static final String[] SAUCES = {"mayo", "mustard", "ketchup", "italian", "thousand island", "vinaigrette"};
-    private static final String[] SIDES = {"au jus", "sauce"};
-
     // Constructor
     public Order() {
         this.orderTime = LocalDateTime.now();

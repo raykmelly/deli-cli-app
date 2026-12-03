@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Passed sandwich into routed methods from the switch case statement, preparing to make the methods.">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
-    </list>
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close()." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -271,11 +269,17 @@
       <option name="project" value="LOCAL" />
       <updated>1796322105491</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close().">
+      <created>1796322589828</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1796322589828</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Created Order.java and OrderItem.java. Can now create an Order object and can move on to creating items to order from the menu." />
     <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price" />
     <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty" />
     <MESSAGE value="Finished cancelOrder(); method" />
@@ -300,6 +304,7 @@
     <MESSAGE value="Added constants inside of Order.java to hold all the possible items you can order with a sandwich" />
     <MESSAGE value="Fixed bug with inches being able to be a string and throwing an error in addSandwich(); Changed cancelOrder(); to not go to the home screen (will add running = true while loops for homeScreen(); and orderScreen();" />
     <MESSAGE value="Passed sandwich into routed methods from the switch case statement, preparing to make the methods." />
-    <option name="LAST_COMMIT_MESSAGE" value="Passed sandwich into routed methods from the switch case statement, preparing to make the methods." />
+    <MESSAGE value="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close()." />
+    <option name="LAST_COMMIT_MESSAGE" value="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close()." />
   </component>
 </project>
