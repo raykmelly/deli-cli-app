@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Fixed order logic (new order each time). Checkout(); now returns a boolean" />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made addDrink(); addChips(); and checkout();">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/Display.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,8 +17,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Interface" />
-        <option value="Class" />
         <option value="Enum" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -332,11 +335,17 @@
       <option name="project" value="LOCAL" />
       <updated>1796326603573</updated>
     </task>
-    <option name="localTasksCounter" value="42" />
+    <task id="LOCAL-00042" summary="Made addDrink(); addChips(); and checkout();">
+      <created>1796326760647</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1796326760647</updated>
+    </task>
+    <option name="localTasksCounter" value="43" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Added some comments, planning how toppings will work with the classes" />
     <MESSAGE value="Began work on Topping class" />
     <MESSAGE value="Finished Topping abstract class" />
     <MESSAGE value="Started on Cheese.java, RegularTopping.java, and Meat.java" />
@@ -361,6 +370,7 @@
     <MESSAGE value="Made Chips.java class" />
     <MESSAGE value="Made ReceiptWriter.java" />
     <MESSAGE value="Fixed order logic (new order each time). Checkout(); now returns a boolean" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fixed order logic (new order each time). Checkout(); now returns a boolean" />
+    <MESSAGE value="Made addDrink(); addChips(); and checkout();" />
+    <option name="LAST_COMMIT_MESSAGE" value="Made addDrink(); addChips(); and checkout();" />
   </component>
 </project>

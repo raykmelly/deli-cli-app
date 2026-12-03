@@ -3,10 +3,16 @@ package com.pluralsight.ui;
 import com.pluralsight.enums.BreadType;
 import com.pluralsight.enums.DrinkSize;
 import com.pluralsight.enums.SandwichSize;
-import com.pluralsight.models.*;
+import com.pluralsight.models.Cheese;
+import com.pluralsight.models.Chips;
+import com.pluralsight.models.Drink;
+import com.pluralsight.models.Meat;
+import com.pluralsight.models.Order;
+import com.pluralsight.models.RegularTopping;
+import com.pluralsight.models.Sandwich;
 import com.pluralsight.util.ReceiptWriter;
 
-import java.util.*;
+import java.util.Scanner;
 
 public class UserInterface {
     // Properties
@@ -14,16 +20,16 @@ public class UserInterface {
     private Order order = new Order();
     private final ReceiptWriter receiptWriter = new ReceiptWriter();
 
-    // Menu data (Toppings)
+    // Menu data
     private static final String[] MEATS = {"steak", "ham", "salami", "roast beef", "chicken", "bacon"};
     private static final String[] CHEESES = {"american", "provolone", "cheddar", "swiss"};
     private static final String[] REGULAR_TOPPINGS = {"lettuce", "peppers", "onions", "tomatoes", "jalapeños", "cucumbers", "pickles", "guacamole", "mushrooms"};
     private static final String[] SAUCES = {"mayo", "mustard", "ketchup", "italian", "thousand island", "vinaigrette"};
     private static final String[] SIDES = {"au jus", "sauce"};
-
-    // Menu data (Drinks / Chips)
     private static final String[] DRINK_FLAVORS = {"cola", "diet cola", "lemon-lime", "root beer", "iced tea", "lemonade"};
     private static final String[] CHIP_TYPES = {"original", "bbq", "sour cream & onion", "salt & vinegar"};
+
+    private static final String CHOICE_PROMPT = "Enter choice:";
 
     // Constructor
     public UserInterface(Scanner scanner) {
@@ -33,46 +39,65 @@ public class UserInterface {
     // Helper Methods
     private int readInt(String prompt, int min, int max) {
         while (true) {
-            System.out.print(prompt);
+            Display.prompt(prompt);
             String input = scanner.nextLine().trim();
             try {
                 int value = Integer.parseInt(input);
                 if (value >= min && value <= max) {
                     return value;
                 }
-                System.out.println("Error: enter a number from " + min + " to " + max);
+                Display.error("Enter a number from " + min + " to " + max);
             } catch (NumberFormatException e) {
-                System.out.println("Error: enter a number from " + min + " to " + max);
+                Display.error("Enter a number from " + min + " to " + max);
             }
         }
     }
 
     private boolean readYesNo(String prompt) {
         while (true) {
-            System.out.print(prompt + " (Y/N): ");
+            Display.prompt(prompt + " (Y/N):");
             String input = scanner.nextLine().trim();
             if (input.equalsIgnoreCase("Y")) {
                 return true;
             } else if (input.equalsIgnoreCase("N")) {
                 return false;
             }
-            System.out.println("Error: enter either Y or N");
+            Display.error("Enter either Y or N");
         }
     }
 
-    private String chooseFromList(String title, String[] options) {
-        // Show a numbered list, return the picked option or null if the user picks 0 (done)
-        System.out.println("\n" + title);
+    private int chooseIndex(String title, String[] options, String zeroLabel) {
+        // Show a numbered menu, return the picked number (1 to options.length) or 0 for the back option
+        String[] menuOptions = new String[options.length + 1];
         for (int i = 0; i < options.length; i++) {
-            System.out.println((i + 1) + ".) " + options[i]);
+            menuOptions[i] = (i + 1) + "|" + options[i];
         }
-        System.out.println("0.) Done");
+        menuOptions[options.length] = "0|" + zeroLabel;
 
-        int choice = readInt("-> Enter choice: ", 0, options.length);
+        Display.menu(title, menuOptions);
+        return readInt(CHOICE_PROMPT, 0, options.length);
+    }
+
+    private String chooseFromList(String title, String[] options, String zeroLabel) {
+        // Return the picked option, or null if the user picks the back option
+        int choice = chooseIndex(title, options, zeroLabel);
         if (choice == 0) {
             return null;
         }
         return options[choice - 1];
+    }
+
+    private <T> T chooseFromValues(String title, T[] values, String zeroLabel) {
+        // Same as chooseFromList, but for enums. Shows each value's toString(), returns the enum value
+        String[] labels = new String[values.length];
+        for (int i = 0; i < values.length; i++) {
+            labels[i] = String.valueOf(values[i]);
+        }
+        int choice = chooseIndex(title, labels, zeroLabel);
+        if (choice == 0) {
+            return null;
+        }
+        return values[choice - 1];
     }
 
     // Methods
@@ -80,13 +105,10 @@ public class UserInterface {
         boolean running = true;
         while (running) {
             // Prompt user for choice
-            System.out.println("\n[HOME SCREEN]");
-            System.out.println("Choose one of the following options");
-            System.out.println("1.) Order");
-            System.out.println("0.) Exit");
+            Display.menu("Home", "1|New order", "0|Exit");
 
-            // Route choice to the possible outcomes and error catch
-            int choice = readInt("-> Enter choice: ", 0, 1);
+            // Route choice to the possible outcomes
+            int choice = readInt(CHOICE_PROMPT, 0, 1);
 
             switch (choice) {
                 case 1 -> {
@@ -97,37 +119,23 @@ public class UserInterface {
                 case 0 -> running = false;
             }
         }
+        Display.hint("\nThanks for stopping by!");
     }
 
     public void orderScreen(){
         boolean running = true;
         while (running) {
-            // Prompt user for choice & display current items ordered
-            System.out.println("\n[ORDER SCREEN]");
+            // Display everything currently in the order, then prompt user for choice
+            Display.order("Current order", order.getItems());
+            Display.menu("Order",
+                    "1|Add sandwich",
+                    "2|Add drink",
+                    "3|Add chips",
+                    "4|Checkout",
+                    "0|Cancel order");
 
-            // Display everything currently in order or display "None"
-            System.out.println("Current items ordered:");
-
-            ArrayList<OrderItem> items = order.getItems();
-            if (items.isEmpty()) {
-                System.out.println("None");
-            } else {
-                for (OrderItem item : items) {
-                    String itemString = item.getDescription() + "\n" +
-                            String.format("    $%.2f\n", item.getPrice());
-                    System.out.println(itemString);
-                }
-            }
-
-            System.out.println("Choose one of the following options");
-            System.out.println("1.) Add sandwich");
-            System.out.println("2.) Add drink");
-            System.out.println("3.) Add chips");
-            System.out.println("4.) Checkout");
-            System.out.println("0.) Cancel order");
-
-            // Route choice to the possible outcomes and error catch
-            int choice = readInt("-> Enter choice: ", 0, 4);
+            // Route choice to the possible outcomes
+            int choice = readInt(CHOICE_PROMPT, 0, 4);
 
             switch (choice) {
                 case 1 -> addSandwich();
@@ -148,76 +156,44 @@ public class UserInterface {
     }
 
     public void addSandwich(){
-        System.out.println("\n[ADD SANDWICH]");
-
-        // Prompt user for the bread type of the sandwich
-        System.out.println("What bread do you want? " + Arrays.toString(BreadType.values()));
-
-        // Route choice to the possible outcomes and error catch
-        BreadType bread = null;
-        while (bread == null) {
-            System.out.print("-> Enter choice: ");
-            String choice = scanner.nextLine().trim().toUpperCase();   // enum names are uppercase
-            try {
-                bread = BreadType.valueOf(choice);
-            } catch (IllegalArgumentException e) {
-                System.out.println("Error: choose one of " + Arrays.toString(BreadType.values()));
-            }
+        // Choose the bread, picking 0 cancels the sandwich
+        BreadType bread = chooseFromValues("Select your bread", BreadType.values(), "Cancel sandwich");
+        if (bread == null) {
+            Display.hint("Sandwich canceled");
+            return;
         }
 
-        // Prompt user for sandwich size
-        System.out.println("What size do you want your sandwich? " + Arrays.toString(SandwichSize.values()));
-
-        // Get the sandwich size
-        SandwichSize size = null;
-        while (size == null) {
-            System.out.print("-> Enter choice: ");
-            // Trim the text
-            String choice = scanner.nextLine().trim();
-            // Replace the quote for inches with nothing
-            choice = choice.replace("\"","");
-            // Get the raw number (inches you picked), ignore anything that isn't a number
-            int inches = -1;
-            try {
-                inches = Integer.parseInt(choice);
-            } catch (NumberFormatException e) {
-                // Leave inches as -1, no size will match
-            }
-            // Find the sandwich size constant with the same picked value
-            for (SandwichSize sandwichSize : SandwichSize.values()) {
-                if (sandwichSize.getInches() == inches) {
-                    size = sandwichSize;
-                }
-            }
-            // Catch errors
-            if (size == null) {
-                System.out.println("Error: pick a correct size: (4\" or 4)");
-            }
+        // Choose the size, picking 0 cancels the sandwich
+        SandwichSize size = chooseFromValues("Select your size", SandwichSize.values(), "Cancel sandwich");
+        if (size == null) {
+            Display.hint("Sandwich canceled");
+            return;
         }
 
         // Prompt user if they want sandwich toasted
-        boolean toasted = readYesNo("Do you want your sandwich toasted?");
+        boolean toasted = readYesNo("Would you like it toasted?");
 
-        Sandwich sandwich = new Sandwich(size,bread,toasted);
+        Sandwich sandwich = new Sandwich(size, bread, toasted);
 
         // Prompt user to add toppings, then add the finished sandwich to the order
         addToppings(sandwich);
         order.addItem(sandwich);
+        Display.success("Sandwich added to your order");
     }
 
     public void addToppings(Sandwich sandwich) {
         boolean running = true;
         while (running) {
-            // Prompt for topping choice selection
-            System.out.println("\nSelect a topping to add");
-            System.out.println("1.) Premium Toppings (Meat / Cheese)");
-            System.out.println("2.) Regular Toppings");
-            System.out.println("3.) Sauces");
-            System.out.println("4.) Sides");
-            System.out.println("0.) Finish");
+            // Show the sandwich so far, then prompt for topping choice selection
+            Display.sandwich(sandwich.getDescription(), sandwich.getPrice());
+            Display.menu("Toppings",
+                    "1|Premium (meat / cheese)",
+                    "2|Regular toppings",
+                    "3|Sauces",
+                    "4|Sides",
+                    "0|Finish sandwich");
 
-            // Validate valid choice + input type
-            int choice = readInt("-> Enter choice: ", 0, 4);
+            int choice = readInt(CHOICE_PROMPT, 0, 4);
 
             // Valid input, move to that screen
             switch (choice) {
@@ -234,31 +210,27 @@ public class UserInterface {
         boolean running = true;
         while (running) {
             // Prompt user for premium topping type (meat or cheese)
-            System.out.println("\n[PREMIUM TOPPINGS]");
-            System.out.println("1.) Meat");
-            System.out.println("2.) Cheese");
-            System.out.println("0.) Back");
+            Display.menu("Premium toppings", "1|Meat", "2|Cheese", "0|Back");
 
-            // Get user choice
-            int choice = readInt("-> Enter choice: ", 0, 2);
+            int choice = readInt(CHOICE_PROMPT, 0, 2);
 
             switch (choice) {
                 case 1 -> {
-                    // Choose meat to select
-                    String name = chooseFromList("Select a meat", MEATS);
+                    // Choose the meat, then check if you want extra
+                    String name = chooseFromList("Select a meat", MEATS, "Back");
                     if (name != null) {
-                        // Check if you want extra meat
                         boolean extra = readYesNo("Do you want extra " + name + "?");
                         sandwich.addTopping(new Meat(name, extra));
+                        Display.success("Added " + (extra ? "extra " : "") + name);
                     }
                 }
                 case 2 -> {
-                    // Choose cheese to select
-                    String name = chooseFromList("Select a cheese", CHEESES);
+                    // Choose the cheese, then check if you want extra
+                    String name = chooseFromList("Select a cheese", CHEESES, "Back");
                     if (name != null) {
-                        // Check if you want extra cheese
                         boolean extra = readYesNo("Do you want extra " + name + "?");
                         sandwich.addTopping(new Cheese(name, extra));
+                        Display.success("Added " + (extra ? "extra " : "") + name);
                     }
                 }
                 // Go to previous screen. Break while loop.
@@ -268,77 +240,76 @@ public class UserInterface {
     }
 
     public void regularToppingsScreen(Sandwich sandwich) {
-        addFreeToppings(sandwich, "[REGULAR TOPPINGS]", REGULAR_TOPPINGS);
+        addFreeToppings(sandwich, "Regular toppings", REGULAR_TOPPINGS);
     }
 
     public void saucesScreen(Sandwich sandwich) {
-        addFreeToppings(sandwich, "[SAUCES]", SAUCES);
+        addFreeToppings(sandwich, "Sauces", SAUCES);
     }
 
     public void sidesScreen(Sandwich sandwich) {
-        addFreeToppings(sandwich, "[SIDES]", SIDES);
+        addFreeToppings(sandwich, "Sides", SIDES);
     }
 
     private void addFreeToppings(Sandwich sandwich, String title, String[] options) {
         // Regular toppings, sauces and sides are all included in the price, so they share one screen
-        String name = chooseFromList(title, options);
+        String name = chooseFromList(title, options, "Done");
         while (name != null) {
             sandwich.addTopping(new RegularTopping(name));
-            name = chooseFromList(title, options);
+            Display.success("Added " + name + " (included)");
+            name = chooseFromList(title, options, "Done");
         }
     }
 
     public void addDrink(){
-        System.out.println("\n[ADD DRINK]");
-
-        // Choose the drink size
-        DrinkSize[] sizes = DrinkSize.values();
-        System.out.println("Select a drink size");
-        for (int i = 0; i < sizes.length; i++) {
-            System.out.println((i + 1) + ".) " + sizes[i]);
-        }
-        int sizeChoice = readInt("-> Enter choice: ", 1, sizes.length);
-
-        // Choose the flavor, picking 0 cancels adding the drink
-        String flavor = chooseFromList("Select a flavor", DRINK_FLAVORS);
-        if (flavor == null) {
-            System.out.println("Message: Drink not added");
+        // Choose the drink size, picking 0 cancels the drink
+        DrinkSize size = chooseFromValues("Select a drink size", DrinkSize.values(), "Cancel");
+        if (size == null) {
+            Display.hint("Drink not added");
             return;
         }
 
-        order.addItem(new Drink(sizes[sizeChoice - 1], flavor));
+        // Choose the flavor, picking 0 cancels the drink
+        String flavor = chooseFromList("Select a flavor", DRINK_FLAVORS, "Cancel");
+        if (flavor == null) {
+            Display.hint("Drink not added");
+            return;
+        }
+
+        Drink drink = new Drink(size, flavor);
+        order.addItem(drink);
+        Display.success("Added " + drink.getDescription());
     }
 
     public void addChips(){
-        System.out.println("\n[ADD CHIPS]");
-
-        // Choose the chip type, picking 0 cancels adding the chips
-        String type = chooseFromList("Select a chip type", CHIP_TYPES);
+        // Choose the chip type, picking 0 cancels the chips
+        String type = chooseFromList("Select a chip type", CHIP_TYPES, "Cancel");
         if (type == null) {
-            System.out.println("Message: Chips not added");
+            Display.hint("Chips not added");
             return;
         }
 
-        order.addItem(new Chips(type));
+        Chips chips = new Chips(type);
+        order.addItem(chips);
+        Display.success("Added " + chips.getDescription());
     }
 
     public boolean checkout(){
-        System.out.println("\n[CHECKOUT]");
-
         // An order needs at least one item
         if (!order.canCheckout()) {
-            System.out.println("Error: add at least one item before checking out");
+            Display.error("Add at least one item before checking out");
             return false;
         }
 
-        // Show the receipt and ask to confirm
-        System.out.println(order.getReceiptText());
+        // Show the order and ask to confirm
+        Display.order("Checkout", order.getItems());
+        System.out.println();
         boolean confirmed = readYesNo("Confirm order?");
 
         if (confirmed) {
             // Create the receipt file and go back to the home screen
             if (receiptWriter.save(order)) {
-                System.out.println("Message: Order confirmed, receipt saved");
+                Display.success("Order confirmed, receipt saved");
             }
         } else {
             // Delete the order and go back to the home screen
@@ -349,10 +320,8 @@ public class UserInterface {
 
     public void cancelOrder(){
         // Delete order
-        System.out.println("\nMessage: Order canceled");
         order.cancelOrder();
+        Display.hint("Order canceled");
     }
 
 }
-
-

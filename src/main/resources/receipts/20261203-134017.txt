@@ -1,0 +1,14 @@
+DELI-cious Receipt
+2026-12-03 13:40:17
+
+medium lemonade
+    $2.50
+bbq chips
+    $1.50
+12" white sandwich (toasted)
+    - chicken (extra)
+    - provolone
+    - sauce
+    $15.25
+
+TOTAL: $19.25

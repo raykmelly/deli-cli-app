@@ -1,18 +1,18 @@
 package com.pluralsight;
 
-import com.pluralsight.enums.BreadType;
-import com.pluralsight.enums.SandwichSize;
-import com.pluralsight.models.Meat;
-import com.pluralsight.models.Sandwich;
+import com.pluralsight.ui.Display;
 import com.pluralsight.ui.UserInterface;
 
-import java.math.BigDecimal;
 import java.util.Scanner;
 
 public class Program {
     public static void main(String[] args) {
-        // Create scanner
+        // Make sure box characters print correctly, then create scanner
+        Display.init();
         Scanner scanner = new Scanner(System.in);
+
+        // Launch screen, waits for the user to press Enter
+        Display.splash(scanner);
 
         // Create userInterface and start program loop
         UserInterface userInterface = new UserInterface(scanner);
