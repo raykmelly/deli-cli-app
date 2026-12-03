@@ -1,14 +1,9 @@
 package com.pluralsight.ui;
 
 import com.pluralsight.enums.BreadType;
+import com.pluralsight.enums.DrinkSize;
 import com.pluralsight.enums.SandwichSize;
-import com.pluralsight.models.Order;
-import com.pluralsight.models.OrderItem;
-import com.pluralsight.models.Sandwich;
-import com.pluralsight.models.Topping;
-import com.pluralsight.models.Cheese;
-import com.pluralsight.models.Meat;
-import com.pluralsight.models.RegularTopping;
+import com.pluralsight.models.*;
 import com.pluralsight.util.ReceiptWriter;
 
 import java.util.*;
@@ -294,15 +289,62 @@ public class UserInterface {
     }
 
     public void addDrink(){
-        //
+        System.out.println("\n[ADD DRINK]");
+
+        // Choose the drink size
+        DrinkSize[] sizes = DrinkSize.values();
+        System.out.println("Select a drink size");
+        for (int i = 0; i < sizes.length; i++) {
+            System.out.println((i + 1) + ".) " + sizes[i]);
+        }
+        int sizeChoice = readInt("-> Enter choice: ", 1, sizes.length);
+
+        // Choose the flavor, picking 0 cancels adding the drink
+        String flavor = chooseFromList("Select a flavor", DRINK_FLAVORS);
+        if (flavor == null) {
+            System.out.println("Message: Drink not added");
+            return;
+        }
+
+        order.addItem(new Drink(sizes[sizeChoice - 1], flavor));
     }
 
     public void addChips(){
-        //
+        System.out.println("\n[ADD CHIPS]");
+
+        // Choose the chip type, picking 0 cancels adding the chips
+        String type = chooseFromList("Select a chip type", CHIP_TYPES);
+        if (type == null) {
+            System.out.println("Message: Chips not added");
+            return;
+        }
+
+        order.addItem(new Chips(type));
     }
 
     public boolean checkout(){
-        //
+        System.out.println("\n[CHECKOUT]");
+
+        // An order needs at least one item
+        if (!order.canCheckout()) {
+            System.out.println("Error: add at least one item before checking out");
+            return false;
+        }
+
+        // Show the receipt and ask to confirm
+        System.out.println(order.getReceiptText());
+        boolean confirmed = readYesNo("Confirm order?");
+
+        if (confirmed) {
+            // Create the receipt file and go back to the home screen
+            if (receiptWriter.save(order)) {
+                System.out.println("Message: Order confirmed, receipt saved");
+            }
+        } else {
+            // Delete the order and go back to the home screen
+            cancelOrder();
+        }
+        return true;
     }
 
     public void cancelOrder(){

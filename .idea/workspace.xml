@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made ReceiptWriter.java">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
-    </list>
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Fixed order logic (new order each time). Checkout(); now returns a boolean" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -328,11 +325,17 @@
       <option name="project" value="LOCAL" />
       <updated>1796325867299</updated>
     </task>
-    <option name="localTasksCounter" value="41" />
+    <task id="LOCAL-00041" summary="Fixed order logic (new order each time). Checkout(); now returns a boolean">
+      <created>1796326603573</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1796326603573</updated>
+    </task>
+    <option name="localTasksCounter" value="42" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Started work on addToppings() inside UserInterface.java." />
     <MESSAGE value="Added some comments, planning how toppings will work with the classes" />
     <MESSAGE value="Began work on Topping class" />
     <MESSAGE value="Finished Topping abstract class" />
@@ -357,6 +360,7 @@
     <MESSAGE value="Made Drink.java class" />
     <MESSAGE value="Made Chips.java class" />
     <MESSAGE value="Made ReceiptWriter.java" />
-    <option name="LAST_COMMIT_MESSAGE" value="Made ReceiptWriter.java" />
+    <MESSAGE value="Fixed order logic (new order each time). Checkout(); now returns a boolean" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixed order logic (new order each time). Checkout(); now returns a boolean" />
   </component>
 </project>
