@@ -1,0 +1,14 @@
+DELI-cious Receipt
+2026-12-03 14:01:23
+
+12" wheat sandwich (toasted)
+    - chicken (extra)
+    - swiss
+    - italian
+    $15.25
+medium lemonade
+    $2.50
+sour cream & onion chips
+    $1.50
+
+TOTAL: $19.25

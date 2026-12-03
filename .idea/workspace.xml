@@ -4,9 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made addDrink(); addChips(); and checkout();">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/Display.java" afterDir="false" />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Had claude make the app look aesthetically pleasing. Underline logic is the same except choosing the bread type isnt a string, its displayed then you choose an int. &#10;&#10;WHATS NEW:&#10;- Display.java (String formatting logic for UserInterface.java. Used for the screens and the home screen)&#10;- UserInterface.java was refactored. Just a large copy and past so the Display.java logic works in it. Surprisingly the code is shorter, but probably because some stuff moved into Display.java (thx clade (you made no mistakes)).&#10;&#10;My logic stays the same, the CLI app looks better.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/BLT.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/PhillyCheeseSteak.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -342,11 +344,17 @@
       <option name="project" value="LOCAL" />
       <updated>1796326760647</updated>
     </task>
-    <option name="localTasksCounter" value="43" />
+    <task id="LOCAL-00043" summary="Had claude make the app look aesthetically pleasing. Underline logic is the same except choosing the bread type isnt a string, its displayed then you choose an int. &#10;&#10;WHATS NEW:&#10;- Display.java (String formatting logic for UserInterface.java. Used for the screens and the home screen)&#10;- UserInterface.java was refactored. Just a large copy and past so the Display.java logic works in it. Surprisingly the code is shorter, but probably because some stuff moved into Display.java (thx clade (you made no mistakes)).&#10;&#10;My logic stays the same, the CLI app looks better.">
+      <created>1796328456092</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1796328456092</updated>
+    </task>
+    <option name="localTasksCounter" value="44" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Began work on Topping class" />
     <MESSAGE value="Finished Topping abstract class" />
     <MESSAGE value="Started on Cheese.java, RegularTopping.java, and Meat.java" />
     <MESSAGE value="Removed setters to Topping.java, remade the addTopping(); method to Sandwich.java, made RegularTopping.java just return 0 for price." />
@@ -371,6 +379,7 @@
     <MESSAGE value="Made ReceiptWriter.java" />
     <MESSAGE value="Fixed order logic (new order each time). Checkout(); now returns a boolean" />
     <MESSAGE value="Made addDrink(); addChips(); and checkout();" />
-    <option name="LAST_COMMIT_MESSAGE" value="Made addDrink(); addChips(); and checkout();" />
+    <MESSAGE value="Had claude make the app look aesthetically pleasing. Underline logic is the same except choosing the bread type isnt a string, its displayed then you choose an int. &#10;&#10;WHATS NEW:&#10;- Display.java (String formatting logic for UserInterface.java. Used for the screens and the home screen)&#10;- UserInterface.java was refactored. Just a large copy and past so the Display.java logic works in it. Surprisingly the code is shorter, but probably because some stuff moved into Display.java (thx clade (you made no mistakes)).&#10;&#10;My logic stays the same, the CLI app looks better." />
+    <option name="LAST_COMMIT_MESSAGE" value="Had claude make the app look aesthetically pleasing. Underline logic is the same except choosing the bread type isnt a string, its displayed then you choose an int. &#10;&#10;WHATS NEW:&#10;- Display.java (String formatting logic for UserInterface.java. Used for the screens and the home screen)&#10;- UserInterface.java was refactored. Just a large copy and past so the Display.java logic works in it. Surprisingly the code is shorter, but probably because some stuff moved into Display.java (thx clade (you made no mistakes)).&#10;&#10;My logic stays the same, the CLI app looks better." />
   </component>
 </project>

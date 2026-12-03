@@ -1,0 +1,10 @@
+DELI-cious Receipt
+2026-12-03 14:18:56
+
+4" white sandwich
+    - cucumbers
+    - steak (extra)
+    - cheddar (extra)
+    $8.05
+
+TOTAL: $8.05
