@@ -13,8 +13,6 @@ public class RegularTopping extends Topping{
     // Methods
     @Override
     public BigDecimal getPrice(SandwichSize size){
-        BigDecimal price = BigDecimal.ZERO;
-
-        return price;
+        return BigDecimal.ZERO;
     }
 }

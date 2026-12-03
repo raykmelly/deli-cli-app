@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Finished Topping abstract class">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Meat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Meat.java" afterDir="false" />
-    </list>
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Started on Cheese.java, RegularTopping.java, and Meat.java" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -173,7 +171,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796259579814</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="Started on Cheese.java, RegularTopping.java, and Meat.java">
+      <created>1796259989083</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796259989083</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -193,6 +198,7 @@
     <MESSAGE value="Added some comments, planning how toppings will work with the classes" />
     <MESSAGE value="Began work on Topping class" />
     <MESSAGE value="Finished Topping abstract class" />
-    <option name="LAST_COMMIT_MESSAGE" value="Finished Topping abstract class" />
+    <MESSAGE value="Started on Cheese.java, RegularTopping.java, and Meat.java" />
+    <option name="LAST_COMMIT_MESSAGE" value="Started on Cheese.java, RegularTopping.java, and Meat.java" />
   </component>
 </project>

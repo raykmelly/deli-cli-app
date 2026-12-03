@@ -22,6 +22,9 @@ public class Sandwich implements OrderItem{
     }
 
     // Methods
+    public void addTopping(Topping topping) {
+        toppings.add(topping);
+    }
     @Override
     public BigDecimal getPrice() {
         return null;
