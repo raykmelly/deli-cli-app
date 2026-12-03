@@ -142,8 +142,8 @@ public class UserInterface {
 
     }
 
-    public void addToppings(Scanner scanner) {
-        //ArrayList<Topping> toppings = new ArrayList<>();
+    public ArrayList<Topping> addToppings(Scanner scanner) {
+        ArrayList<Topping> toppings = new ArrayList<>();
         while (true) {
             // Prompt for topping choice selection
             System.out.println("Select a topping to add");
@@ -168,6 +168,7 @@ public class UserInterface {
             }
 
         }
+        return toppings;
     }
 
     public void addDrink(){
