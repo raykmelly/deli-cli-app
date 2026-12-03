@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Asked user if they wanted the sandwich toasted in UserInterface.java, created sandwich, passed it to addToppings();">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added helper methods inside of UserInterface.java for int choices (multiple choice) and boolean yes/no (toasted check)">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -229,7 +230,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796272638215</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="Added helper methods inside of UserInterface.java for int choices (multiple choice) and boolean yes/no (toasted check)">
+      <created>1796317827268</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1796317827268</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -257,6 +265,7 @@
     <MESSAGE value="Updated getPrice(); on Sandwich.java. Added the price of the toppings on the sandwich to the total price" />
     <MESSAGE value="Fixed Sandwich.java class's getDescription(); method to actually return a string with a description of the sandwich. &#10;&#10;Started work on addToppings(); on UserInterface.java" />
     <MESSAGE value="Asked user if they wanted the sandwich toasted in UserInterface.java, created sandwich, passed it to addToppings();" />
-    <option name="LAST_COMMIT_MESSAGE" value="Asked user if they wanted the sandwich toasted in UserInterface.java, created sandwich, passed it to addToppings();" />
+    <MESSAGE value="Added helper methods inside of UserInterface.java for int choices (multiple choice) and boolean yes/no (toasted check)" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added helper methods inside of UserInterface.java for int choices (multiple choice) and boolean yes/no (toasted check)" />
   </component>
 </project>
