@@ -17,8 +17,8 @@ public class Program {
 //        BigDecimal testMeatPrice = new Meat("ham",true).getPrice(SandwichSize.FOUR_INCH);
 //        System.out.println(testMeatPrice);
 
-        BigDecimal testSandwichPrice = new Sandwich(SandwichSize.FOUR_INCH, BreadType.WHEAT,false).getPrice();
-        System.out.println(testSandwichPrice);
+//        BigDecimal testSandwichPrice = new Sandwich(SandwichSize.FOUR_INCH, BreadType.WHEAT,false).getPrice();
+//        System.out.println(testSandwichPrice);
 
         // Create userInterface and start program loop
         UserInterface userInterface = new UserInterface(scanner);

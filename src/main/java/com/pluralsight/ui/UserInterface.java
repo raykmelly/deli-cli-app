@@ -4,6 +4,7 @@ import com.pluralsight.enums.BreadType;
 import com.pluralsight.enums.SandwichSize;
 import com.pluralsight.models.Order;
 import com.pluralsight.models.OrderItem;
+import com.pluralsight.models.Sandwich;
 import com.pluralsight.models.Topping;
 
 import java.util.*;
@@ -137,44 +138,62 @@ public class UserInterface {
             }
         }
 
-        // Prompt for adding toppings
-        addToppings();
+        // Prompt user if they want sandwich toasted
+        System.out.println("Do you want your sandwich toasted? (Y/N)");
+        String choice = "None";
+        boolean toasted = false;
+        while (choice.equalsIgnoreCase("None")) {
+            System.out.print("-> Enter choice: ");
+            choice = scanner.nextLine();
+            if (choice.equalsIgnoreCase("Y")) {
+                // Chose yes, change toasted to true
+                toasted = true;
+            } else if (!choice.equalsIgnoreCase("N")) {
+                // Didn't choose no, (yes already verified false), error message
+                System.out.println("Error: enter either (Y or N)");
+                choice = "None";
+            }
+        }
 
+        Sandwich sandwich = new Sandwich(size,bread,toasted);
+        System.out.println(sandwich.getDescription());
+
+        // Prompt user to add toppings
+        //addToppings(sandwich);
     }
 
-    public void addToppings() {
-        ArrayList<Topping> toppings = new ArrayList<>();
-        while (true) {
-            // Prompt for topping choice selection
-            System.out.println("Select a topping to add");
-            System.out.println("1.) Premium Toppings (Meat / Cheese)");
-            System.out.println("2.) Regular Toppings");
-            System.out.println("3.) Sauces");
-            System.out.println("4.) Sides");
-            System.out.println("0.) Finish");
-
-            // Validate valid choice + input type
-            boolean running = true;
-            while (running) {
-                try {
-                    int choice = scanner.nextInt();
-                    scanner.nextLine();
-                    if (choice >= 0 && choice <= 4) {
-                        // Valid input, move to that screen
-                        switch (choice) {
-                            case 1 -> premiumToppingsScreen();
-                            case 2 -> regularToppingsScreen();
-                            case 3 -> saucesScreen();
-                            case 4 -> sidesScreen();
-                            case 0 -> running = false;
-                        }
-                    }
-                } catch (InputMismatchException e) {
-                    System.out.println("Error: select a valid number");
-                }
-            }
-
-        }
+    public void addToppings(Sandwich sandwich) {
+//        while (true) {
+//            // Prompt for topping choice selection
+//            System.out.println("Select a topping to add");
+//            System.out.println("1.) Premium Toppings (Meat / Cheese)");
+//            System.out.println("2.) Regular Toppings");
+//            System.out.println("3.) Sauces");
+//            System.out.println("4.) Sides");
+//            System.out.println("0.) Finish");
+//
+//            // Validate valid choice + input type
+//            boolean running = true;
+//            while (running) {
+//                try {
+//                    int choice = scanner.nextInt();
+//                    scanner.nextLine();
+//                    if (choice >= 0 && choice <= 4) {
+//                        // Valid input, move to that screen
+//                        switch (choice) {
+//                            case 1 -> premiumToppingsScreen();
+//                            case 2 -> regularToppingsScreen();
+//                            case 3 -> saucesScreen();
+//                            case 4 -> sidesScreen();
+//                            case 0 -> running = false;
+//                        }
+//                    }
+//                } catch (InputMismatchException e) {
+//                    System.out.println("Error: select a valid number");
+//                }
+//            }
+//
+//        }
     }
 
     public void addDrink(){
