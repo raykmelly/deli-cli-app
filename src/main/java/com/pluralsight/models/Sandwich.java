@@ -28,12 +28,18 @@ public class Sandwich implements OrderItem{
     @Override
     public BigDecimal getPrice() {
         BigDecimal price = BigDecimal.ZERO;
-        // Regular prices for sandwich
+        // Get the base price of the sandwich
         switch (size){
             case FOUR_INCH -> price = new BigDecimal("5.50");
             case EIGHT_INCH -> price = new BigDecimal("7.00");
             case TWELVE_INCH -> price = new BigDecimal("8.50");
         }
+
+        // Add on the toppings prices
+        for (Topping topping : toppings) {
+            price = price.add(topping.getPrice(size));
+        }
+
         return price;
     }
 
