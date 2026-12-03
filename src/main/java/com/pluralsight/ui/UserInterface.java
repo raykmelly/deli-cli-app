@@ -9,20 +9,26 @@ import com.pluralsight.models.Topping;
 import com.pluralsight.models.Cheese;
 import com.pluralsight.models.Meat;
 import com.pluralsight.models.RegularTopping;
+import com.pluralsight.util.ReceiptWriter;
 
 import java.util.*;
 
 public class UserInterface {
     // Properties
     private final Scanner scanner;
-    private final Order order = new Order();
+    private Order order = new Order();
+    private final ReceiptWriter receiptWriter = new ReceiptWriter();
 
-    // Menu data
+    // Menu data (Toppings)
     private static final String[] MEATS = {"steak", "ham", "salami", "roast beef", "chicken", "bacon"};
     private static final String[] CHEESES = {"american", "provolone", "cheddar", "swiss"};
     private static final String[] REGULAR_TOPPINGS = {"lettuce", "peppers", "onions", "tomatoes", "jalapeños", "cucumbers", "pickles", "guacamole", "mushrooms"};
     private static final String[] SAUCES = {"mayo", "mustard", "ketchup", "italian", "thousand island", "vinaigrette"};
     private static final String[] SIDES = {"au jus", "sauce"};
+
+    // Menu data (Drinks / Chips)
+    private static final String[] DRINK_FLAVORS = {"cola", "diet cola", "lemon-lime", "root beer", "iced tea", "lemonade"};
+    private static final String[] CHIP_TYPES = {"original", "bbq", "sour cream & onion", "salt & vinegar"};
 
     // Constructor
     public UserInterface(Scanner scanner) {
@@ -88,7 +94,11 @@ public class UserInterface {
             int choice = readInt("-> Enter choice: ", 0, 1);
 
             switch (choice) {
-                case 1 -> orderScreen();
+                case 1 -> {
+                    // Start a fresh order (new order time, empty item list)
+                    order = new Order();
+                    orderScreen();
+                }
                 case 0 -> running = false;
             }
         }
@@ -128,7 +138,12 @@ public class UserInterface {
                 case 1 -> addSandwich();
                 case 2 -> addDrink();
                 case 3 -> addChips();
-                case 4 -> checkout();
+                case 4 -> {
+                    // Checkout returns true when the order is finished or canceled
+                    if (checkout()) {
+                        running = false;
+                    }
+                }
                 case 0 -> {
                     cancelOrder();
                     running = false;
@@ -286,7 +301,7 @@ public class UserInterface {
         //
     }
 
-    public void checkout(){
+    public boolean checkout(){
         //
     }
 
