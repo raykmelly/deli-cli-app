@@ -223,28 +223,35 @@ public class UserInterface {
     public void premiumToppingsScreen(Sandwich sandwich) {
         boolean running = true;
         while (running) {
+            // Prompt user for premium topping type (meat or cheese)
             System.out.println("\n[PREMIUM TOPPINGS]");
             System.out.println("1.) Meat");
             System.out.println("2.) Cheese");
             System.out.println("0.) Back");
 
+            // Get user choice
             int choice = readInt("-> Enter choice: ", 0, 2);
 
             switch (choice) {
                 case 1 -> {
+                    // Choose meat to select
                     String name = chooseFromList("Select a meat", MEATS);
                     if (name != null) {
+                        // Check if you want extra meat
                         boolean extra = readYesNo("Do you want extra " + name + "?");
                         sandwich.addTopping(new Meat(name, extra));
                     }
                 }
                 case 2 -> {
+                    // Choose cheese to select
                     String name = chooseFromList("Select a cheese", CHEESES);
                     if (name != null) {
+                        // Check if you want extra cheese
                         boolean extra = readYesNo("Do you want extra " + name + "?");
                         sandwich.addTopping(new Cheese(name, extra));
                     }
                 }
+                // Go to previous screen. Break while loop.
                 case 0 -> running = false;
             }
         }
