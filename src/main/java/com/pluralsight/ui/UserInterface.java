@@ -138,19 +138,19 @@ public class UserInterface {
         }
 
         // Prompt for adding toppings
-        addToppings(scanner);
+        addToppings();
 
     }
 
-    public ArrayList<Topping> addToppings(Scanner scanner) {
+    public ArrayList<Topping> addToppings() {
         ArrayList<Topping> toppings = new ArrayList<>();
         while (true) {
             // Prompt for topping choice selection
             System.out.println("Select a topping to add");
             System.out.println("1.) Premium Toppings (Meat / Cheese)");
             System.out.println("2.) Regular Toppings");
-            System.out.println("4.) Sauces");
-            System.out.println("5.) Sides");
+            System.out.println("3.) Sauces");
+            System.out.println("4.) Sides");
             System.out.println("0.) Finish");
 
             // Validate valid choice + input type
@@ -159,7 +159,7 @@ public class UserInterface {
                 try {
                     int choice = scanner.nextInt();
                     scanner.nextLine();
-                    if (choice >= 0 && choice <= 5) {
+                    if (choice >= 0 && choice <= 4) {
                         // Valid input, move to that screen
                     }
                 } catch (InputMismatchException e) {

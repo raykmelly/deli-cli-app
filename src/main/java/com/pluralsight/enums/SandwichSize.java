@@ -5,7 +5,8 @@ public enum SandwichSize {
 
     private final int inches;
 
-    SandwichSize(int inches) {            // constructor, runs once per constant
+    // constructor, runs once per constant
+    SandwichSize(int inches) {
         this.inches = inches;
     }
 
