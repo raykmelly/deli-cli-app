@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Moved menu data from Order.java to UserInterface.java">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added comments">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -285,12 +287,24 @@
       <option name="project" value="LOCAL" />
       <updated>1796322704492</updated>
     </task>
-    <option name="localTasksCounter" value="35" />
+    <task id="LOCAL-00035" summary="Finished premiumToppingsScreen(); method. Can add toppings from Meats and Cheeses.">
+      <created>1796323356180</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1796323356180</updated>
+    </task>
+    <task id="LOCAL-00036" summary="Added comments">
+      <created>1796323628204</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1796323628205</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty" />
-    <MESSAGE value="Finished cancelOrder(); method" />
     <MESSAGE value="Made Sandwich.java class (unfinished + untested). Started on the addSandwich(); method. Began learning about Enums for best practices. Made &quot;BreadType&quot; enum and new package." />
     <MESSAGE value="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)" />
     <MESSAGE value="Made the sandwich size picker" />
@@ -314,6 +328,8 @@
     <MESSAGE value="Passed sandwich into routed methods from the switch case statement, preparing to make the methods." />
     <MESSAGE value="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close()." />
     <MESSAGE value="Moved menu data from Order.java to UserInterface.java" />
-    <option name="LAST_COMMIT_MESSAGE" value="Moved menu data from Order.java to UserInterface.java" />
+    <MESSAGE value="Finished premiumToppingsScreen(); method. Can add toppings from Meats and Cheeses." />
+    <MESSAGE value="Added comments" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added comments" />
   </component>
 </project>

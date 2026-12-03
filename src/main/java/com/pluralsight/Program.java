@@ -14,12 +14,6 @@ public class Program {
         // Create scanner
         Scanner scanner = new Scanner(System.in);
 
-//        BigDecimal testMeatPrice = new Meat("ham",true).getPrice(SandwichSize.FOUR_INCH);
-//        System.out.println(testMeatPrice);
-
-//        BigDecimal testSandwichPrice = new Sandwich(SandwichSize.FOUR_INCH, BreadType.WHEAT,false).getPrice();
-//        System.out.println(testSandwichPrice);
-
         // Create userInterface and start program loop
         UserInterface userInterface = new UserInterface(scanner);
         userInterface.homeScreen();

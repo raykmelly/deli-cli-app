@@ -258,15 +258,24 @@ public class UserInterface {
     }
 
     public void regularToppingsScreen(Sandwich sandwich) {
-
+        addFreeToppings(sandwich, "[REGULAR TOPPINGS]", REGULAR_TOPPINGS);
     }
 
     public void saucesScreen(Sandwich sandwich) {
-
+        addFreeToppings(sandwich, "[SAUCES]", SAUCES);
     }
 
     public void sidesScreen(Sandwich sandwich) {
+        addFreeToppings(sandwich, "[SIDES]", SIDES);
+    }
 
+    private void addFreeToppings(Sandwich sandwich, String title, String[] options) {
+        // Regular toppings, sauces and sides are all included in the price, so they share one screen
+        String name = chooseFromList(title, options);
+        while (name != null) {
+            sandwich.addTopping(new RegularTopping(name));
+            name = chooseFromList(title, options);
+        }
     }
 
     public void addDrink(){
