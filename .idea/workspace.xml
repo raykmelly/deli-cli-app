@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made switch case for routing enums from SandwichSize.java to price for Cheese.java">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made Meat.java and Cheese.java getPrice(); methods add on the extra charge if getExtra(); is true (The user wants an extra amount -&gt; check size -&gt; add on top of base price)">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Meat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Meat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Sandwich.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Sandwich.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -196,7 +196,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796268798353</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="Made Meat.java and Cheese.java getPrice(); methods add on the extra charge if getExtra(); is true (The user wants an extra amount -&gt; check size -&gt; add on top of base price)">
+      <created>1796269535979</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1796269535979</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -219,6 +226,7 @@
     <MESSAGE value="Started on Cheese.java, RegularTopping.java, and Meat.java" />
     <MESSAGE value="Removed setters to Topping.java, remade the addTopping(); method to Sandwich.java, made RegularTopping.java just return 0 for price." />
     <MESSAGE value="Made switch case for routing enums from SandwichSize.java to price for Cheese.java" />
-    <option name="LAST_COMMIT_MESSAGE" value="Made switch case for routing enums from SandwichSize.java to price for Cheese.java" />
+    <MESSAGE value="Made Meat.java and Cheese.java getPrice(); methods add on the extra charge if getExtra(); is true (The user wants an extra amount -&gt; check size -&gt; add on top of base price)" />
+    <option name="LAST_COMMIT_MESSAGE" value="Made Meat.java and Cheese.java getPrice(); methods add on the extra charge if getExtra(); is true (The user wants an extra amount -&gt; check size -&gt; add on top of base price)" />
   </component>
 </project>
