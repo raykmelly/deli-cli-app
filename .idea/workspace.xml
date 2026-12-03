@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added comments">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Program.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Created addFreeToppings(); that makes you choose from a list of toppings that are free. Its used for: &#10;- regularToppingsScreen();&#10;- saucesScreen();&#10;- sidesScreen();">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Drink.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Drink.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -301,11 +299,17 @@
       <option name="project" value="LOCAL" />
       <updated>1796323628205</updated>
     </task>
-    <option name="localTasksCounter" value="37" />
+    <task id="LOCAL-00037" summary="Created addFreeToppings(); that makes you choose from a list of toppings that are free. Its used for: &#10;- regularToppingsScreen();&#10;- saucesScreen();&#10;- sidesScreen();">
+      <created>1796324173793</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1796324173793</updated>
+    </task>
+    <option name="localTasksCounter" value="38" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Made Sandwich.java class (unfinished + untested). Started on the addSandwich(); method. Began learning about Enums for best practices. Made &quot;BreadType&quot; enum and new package." />
     <MESSAGE value="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)" />
     <MESSAGE value="Made the sandwich size picker" />
     <MESSAGE value="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters." />
@@ -330,6 +334,7 @@
     <MESSAGE value="Moved menu data from Order.java to UserInterface.java" />
     <MESSAGE value="Finished premiumToppingsScreen(); method. Can add toppings from Meats and Cheeses." />
     <MESSAGE value="Added comments" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added comments" />
+    <MESSAGE value="Created addFreeToppings(); that makes you choose from a list of toppings that are free. Its used for: &#10;- regularToppingsScreen();&#10;- saucesScreen();&#10;- sidesScreen();" />
+    <option name="LAST_COMMIT_MESSAGE" value="Created addFreeToppings(); that makes you choose from a list of toppings that are free. Its used for: &#10;- regularToppingsScreen();&#10;- saucesScreen();&#10;- sidesScreen();" />
   </component>
 </project>
