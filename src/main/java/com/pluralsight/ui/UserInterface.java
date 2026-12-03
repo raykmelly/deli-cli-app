@@ -66,55 +66,64 @@ public class UserInterface {
 
     // Methods
     public void homeScreen(){
-        // Prompt user for choice
-        System.out.println("\n[HOME SCREEN]");
-        System.out.println("Choose one of the following options");
-        System.out.println("1.) Order");
-        System.out.println("0.) Exit");
+        boolean running = true;
+        while (running) {
+            // Prompt user for choice
+            System.out.println("\n[HOME SCREEN]");
+            System.out.println("Choose one of the following options");
+            System.out.println("1.) Order");
+            System.out.println("0.) Exit");
 
-        // Route choice to the possible outcomes and error catch
-        int choice = readInt("-> Enter choice: ", 0, 1);
+            // Route choice to the possible outcomes and error catch
+            int choice = readInt("-> Enter choice: ", 0, 1);
 
-        switch (choice){
-            case 1 -> orderScreen();
-            case 0 -> System.exit(0);
+            switch (choice) {
+                case 1 -> orderScreen();
+                case 0 -> running = false;
+            }
         }
     }
 
     public void orderScreen(){
-        // Prompt user for choice & display current items ordered
-        System.out.println("\n[ORDER SCREEN]");
+        boolean running = true;
+        while (running) {
+            // Prompt user for choice & display current items ordered
+            System.out.println("\n[ORDER SCREEN]");
 
-        // Display everything currently in order or display "None"
-        System.out.println("Current items ordered:");
+            // Display everything currently in order or display "None"
+            System.out.println("Current items ordered:");
 
-        ArrayList<OrderItem> items = order.getItems();
-        if (items.isEmpty()) {
-            System.out.println("None");
-        } else {
-            for (OrderItem item : items) {
-                String itemString = item.getDescription() + "\n" +
-                        String.format("    $%.2f\n", item.getPrice());
-                System.out.println(itemString);
+            ArrayList<OrderItem> items = order.getItems();
+            if (items.isEmpty()) {
+                System.out.println("None");
+            } else {
+                for (OrderItem item : items) {
+                    String itemString = item.getDescription() + "\n" +
+                            String.format("    $%.2f\n", item.getPrice());
+                    System.out.println(itemString);
+                }
             }
-        }
 
-        System.out.println("Choose one of the following options");
-        System.out.println("1.) Add sandwich");
-        System.out.println("2.) Add drink");
-        System.out.println("3.) Add chips");
-        System.out.println("4.) Checkout");
-        System.out.println("0.) Cancel order");
+            System.out.println("Choose one of the following options");
+            System.out.println("1.) Add sandwich");
+            System.out.println("2.) Add drink");
+            System.out.println("3.) Add chips");
+            System.out.println("4.) Checkout");
+            System.out.println("0.) Cancel order");
 
-        // Route choice to the possible outcomes and error catch
-        int choice = readInt("-> Enter choice: ", 0, 4);
+            // Route choice to the possible outcomes and error catch
+            int choice = readInt("-> Enter choice: ", 0, 4);
 
-        switch (choice){
-            case 1 -> addSandwich();
-            case 2 -> addDrink();
-            case 3 -> addChips();
-            case 4 -> checkout();
-            case 0 -> cancelOrder();
+            switch (choice) {
+                case 1 -> addSandwich();
+                case 2 -> addDrink();
+                case 3 -> addChips();
+                case 4 -> checkout();
+                case 0 -> {
+                    cancelOrder();
+                    running = false;
+                }
+            }
         }
     }
 
@@ -174,9 +183,6 @@ public class UserInterface {
         // Prompt user to add toppings, then add the finished sandwich to the order
         addToppings(sandwich);
         order.addItem(sandwich);
-
-        // Prompt user to add toppings
-        //addToppings(sandwich);
     }
 
     public void addToppings(Sandwich sandwich) {
