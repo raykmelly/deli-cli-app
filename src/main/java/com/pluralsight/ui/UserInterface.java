@@ -160,7 +160,7 @@ public class UserInterface {
                     int choice = scanner.nextInt();
                     scanner.nextLine();
                     if (choice >= 0 && choice <= 5) {
-
+                        // Valid input, move to that screen
                     }
                 } catch (InputMismatchException e) {
                     System.out.println("Error: select a valid number");

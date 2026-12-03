@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters.">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Started work on addToppings() inside UserInterface.java.">
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -138,7 +138,21 @@
       <option name="project" value="LOCAL" />
       <updated>1796230712998</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="Started work on addToppings() inside UserInterface.java.">
+      <created>1796258282151</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796258282151</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Started work on addToppings() inside UserInterface.java.">
+      <created>1796258349579</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1796258349579</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -154,6 +168,7 @@
     <MESSAGE value="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)" />
     <MESSAGE value="Made the sandwich size picker" />
     <MESSAGE value="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters." />
-    <option name="LAST_COMMIT_MESSAGE" value="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters." />
+    <MESSAGE value="Started work on addToppings() inside UserInterface.java." />
+    <option name="LAST_COMMIT_MESSAGE" value="Started work on addToppings() inside UserInterface.java." />
   </component>
 </project>
