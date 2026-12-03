@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Created addFreeToppings(); that makes you choose from a list of toppings that are free. Its used for: &#10;- regularToppingsScreen();&#10;- saucesScreen();&#10;- sidesScreen();">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Drink.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/models/Drink.java" afterDir="false" />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made Chips.java class">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -306,12 +306,24 @@
       <option name="project" value="LOCAL" />
       <updated>1796324173793</updated>
     </task>
-    <option name="localTasksCounter" value="38" />
+    <task id="LOCAL-00038" summary="Made Drink.java class">
+      <created>1796324964280</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1796324964280</updated>
+    </task>
+    <task id="LOCAL-00039" summary="Made Chips.java class">
+      <created>1796325073083</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1796325073083</updated>
+    </task>
+    <option name="localTasksCounter" value="40" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)" />
-    <MESSAGE value="Made the sandwich size picker" />
     <MESSAGE value="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters." />
     <MESSAGE value="Started work on addToppings() inside UserInterface.java." />
     <MESSAGE value="Added some comments, planning how toppings will work with the classes" />
@@ -335,6 +347,8 @@
     <MESSAGE value="Finished premiumToppingsScreen(); method. Can add toppings from Meats and Cheeses." />
     <MESSAGE value="Added comments" />
     <MESSAGE value="Created addFreeToppings(); that makes you choose from a list of toppings that are free. Its used for: &#10;- regularToppingsScreen();&#10;- saucesScreen();&#10;- sidesScreen();" />
-    <option name="LAST_COMMIT_MESSAGE" value="Created addFreeToppings(); that makes you choose from a list of toppings that are free. Its used for: &#10;- regularToppingsScreen();&#10;- saucesScreen();&#10;- sidesScreen();" />
+    <MESSAGE value="Made Drink.java class" />
+    <MESSAGE value="Made Chips.java class" />
+    <option name="LAST_COMMIT_MESSAGE" value="Made Chips.java class" />
   </component>
 </project>
