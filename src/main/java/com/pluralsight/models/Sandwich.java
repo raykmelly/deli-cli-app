@@ -45,7 +45,23 @@ public class Sandwich implements OrderItem{
 
     @Override
     public String getDescription() {
-        return null;
+        StringBuilder sb = new StringBuilder();
+
+        // Header line: size, bread, and toasted status
+        sb.append(size).append(" ").append(breadType).append(" sandwich");
+        if (toasted) {
+            sb.append(" (toasted)");
+        }
+
+        // One indented line per topping, marking the extras
+        for (Topping topping : toppings) {
+            sb.append("\n    - ").append(topping.getName());
+            if (topping.isExtra()) {
+                sb.append(" (extra)");
+            }
+        }
+
+        return sb.toString();
     }
 
 }

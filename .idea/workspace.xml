@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Updated getPrice(); on Sandwich.java. Routed to the price of the sandwich based off of the SandwichSize enum" />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Updated getPrice(); on Sandwich.java. Added the price of the toppings on the sandwich to the total price">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -206,7 +208,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796270717442</updated>
     </task>
-    <option name="localTasksCounter" value="24" />
+    <task id="LOCAL-00024" summary="Updated getPrice(); on Sandwich.java. Added the price of the toppings on the sandwich to the total price">
+      <created>1796270848143</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1796270848143</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -231,6 +240,7 @@
     <MESSAGE value="Made switch case for routing enums from SandwichSize.java to price for Cheese.java" />
     <MESSAGE value="Made Meat.java and Cheese.java getPrice(); methods add on the extra charge if getExtra(); is true (The user wants an extra amount -&gt; check size -&gt; add on top of base price)" />
     <MESSAGE value="Updated getPrice(); on Sandwich.java. Routed to the price of the sandwich based off of the SandwichSize enum" />
-    <option name="LAST_COMMIT_MESSAGE" value="Updated getPrice(); on Sandwich.java. Routed to the price of the sandwich based off of the SandwichSize enum" />
+    <MESSAGE value="Updated getPrice(); on Sandwich.java. Added the price of the toppings on the sandwich to the total price" />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated getPrice(); on Sandwich.java. Added the price of the toppings on the sandwich to the total price" />
   </component>
 </project>
