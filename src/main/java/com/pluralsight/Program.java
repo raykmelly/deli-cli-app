@@ -1,7 +1,10 @@
 package com.pluralsight;
 
+import com.pluralsight.enums.SandwichSize;
+import com.pluralsight.models.Meat;
 import com.pluralsight.ui.UserInterface;
 
+import java.math.BigDecimal;
 import java.util.Scanner;
 
 public class Program {

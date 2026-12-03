@@ -138,36 +138,36 @@ public class UserInterface {
         }
 
         // Prompt for adding toppings
-        addToppings();
+        //addToppings();
 
     }
 
     public ArrayList<Topping> addToppings() {
         ArrayList<Topping> toppings = new ArrayList<>();
-        while (true) {
-            // Prompt for topping choice selection
-            System.out.println("Select a topping to add");
-            System.out.println("1.) Premium Toppings (Meat / Cheese)");
-            System.out.println("2.) Regular Toppings");
-            System.out.println("3.) Sauces");
-            System.out.println("4.) Sides");
-            System.out.println("0.) Finish");
-
-            // Validate valid choice + input type
-            boolean running = true;
-            while (running) {
-                try {
-                    int choice = scanner.nextInt();
-                    scanner.nextLine();
-                    if (choice >= 0 && choice <= 4) {
-                        // Valid input, move to that screen
-                    }
-                } catch (InputMismatchException e) {
-                    System.out.println("Error: select a valid number");
-                }
-            }
-
-        }
+//        while (true) {
+//            // Prompt for topping choice selection
+//            System.out.println("Select a topping to add");
+//            System.out.println("1.) Premium Toppings (Meat / Cheese)");
+//            System.out.println("2.) Regular Toppings");
+//            System.out.println("3.) Sauces");
+//            System.out.println("4.) Sides");
+//            System.out.println("0.) Finish");
+//
+//            // Validate valid choice + input type
+//            boolean running = true;
+//            while (running) {
+//                try {
+//                    int choice = scanner.nextInt();
+//                    scanner.nextLine();
+//                    if (choice >= 0 && choice <= 4) {
+//                        // Valid input, move to that screen
+//                    }
+//                } catch (InputMismatchException e) {
+//                    System.out.println("Error: select a valid number");
+//                }
+//            }
+//
+//        }
         return toppings;
     }
 
