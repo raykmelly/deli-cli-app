@@ -6,6 +6,9 @@ import com.pluralsight.models.Order;
 import com.pluralsight.models.OrderItem;
 import com.pluralsight.models.Sandwich;
 import com.pluralsight.models.Topping;
+import com.pluralsight.models.Cheese;
+import com.pluralsight.models.Meat;
+import com.pluralsight.models.RegularTopping;
 
 import java.util.*;
 
@@ -217,6 +220,47 @@ public class UserInterface {
         }
     }
 
+    public void premiumToppingsScreen(Sandwich sandwich) {
+        boolean running = true;
+        while (running) {
+            System.out.println("\n[PREMIUM TOPPINGS]");
+            System.out.println("1.) Meat");
+            System.out.println("2.) Cheese");
+            System.out.println("0.) Back");
+
+            int choice = readInt("-> Enter choice: ", 0, 2);
+
+            switch (choice) {
+                case 1 -> {
+                    String name = chooseFromList("Select a meat", MEATS);
+                    if (name != null) {
+                        boolean extra = readYesNo("Do you want extra " + name + "?");
+                        sandwich.addTopping(new Meat(name, extra));
+                    }
+                }
+                case 2 -> {
+                    String name = chooseFromList("Select a cheese", CHEESES);
+                    if (name != null) {
+                        boolean extra = readYesNo("Do you want extra " + name + "?");
+                        sandwich.addTopping(new Cheese(name, extra));
+                    }
+                }
+                case 0 -> running = false;
+            }
+        }
+    }
+
+    public void regularToppingsScreen(Sandwich sandwich) {
+
+    }
+
+    public void saucesScreen(Sandwich sandwich) {
+
+    }
+
+    public void sidesScreen(Sandwich sandwich) {
+
+    }
 
     public void addDrink(){
         //

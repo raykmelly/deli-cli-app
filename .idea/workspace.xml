@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close()." />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Moved menu data from Order.java to UserInterface.java">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -276,11 +278,17 @@
       <option name="project" value="LOCAL" />
       <updated>1796322589828</updated>
     </task>
-    <option name="localTasksCounter" value="34" />
+    <task id="LOCAL-00034" summary="Moved menu data from Order.java to UserInterface.java">
+      <created>1796322704492</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1796322704492</updated>
+    </task>
+    <option name="localTasksCounter" value="35" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price" />
     <MESSAGE value="Added logic to orderScreen(); that displays the ordered items and their price or &quot;none&quot; if order arraylist is empty" />
     <MESSAGE value="Finished cancelOrder(); method" />
     <MESSAGE value="Made Sandwich.java class (unfinished + untested). Started on the addSandwich(); method. Began learning about Enums for best practices. Made &quot;BreadType&quot; enum and new package." />
@@ -305,6 +313,7 @@
     <MESSAGE value="Fixed bug with inches being able to be a string and throwing an error in addSandwich(); Changed cancelOrder(); to not go to the home screen (will add running = true while loops for homeScreen(); and orderScreen();" />
     <MESSAGE value="Passed sandwich into routed methods from the switch case statement, preparing to make the methods." />
     <MESSAGE value="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close()." />
-    <option name="LAST_COMMIT_MESSAGE" value="Added loops to homeScreen(); and orderScreen(); so breaking them goes to the previous. System.exit(0) no longer needed, and the program will end with the scanner.close()." />
+    <MESSAGE value="Moved menu data from Order.java to UserInterface.java" />
+    <option name="LAST_COMMIT_MESSAGE" value="Moved menu data from Order.java to UserInterface.java" />
   </component>
 </project>
