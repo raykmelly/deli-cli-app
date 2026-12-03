@@ -183,7 +183,7 @@ public class UserInterface {
         boolean running = true;
         while (running) {
             // Prompt for topping choice selection
-            System.out.println("Select a topping to add");
+            System.out.println("\nSelect a topping to add");
             System.out.println("1.) Premium Toppings (Meat / Cheese)");
             System.out.println("2.) Regular Toppings");
             System.out.println("3.) Sauces");
@@ -191,14 +191,14 @@ public class UserInterface {
             System.out.println("0.) Finish");
 
             // Validate valid choice + input type
-            int choice = readInt("-> Enter choice: ",0,4);
+            int choice = readInt("-> Enter choice: ", 0, 4);
 
             // Valid input, move to that screen
             switch (choice) {
-                case 1 -> premiumToppingsScreen();
-                case 2 -> regularToppingsScreen();
-                case 3 -> saucesScreen();
-                case 4 -> sidesScreen();
+                case 1 -> premiumToppingsScreen(sandwich);
+                case 2 -> regularToppingsScreen(sandwich);
+                case 3 -> saucesScreen(sandwich);
+                case 4 -> sidesScreen(sandwich);
                 case 0 -> running = false;
             }
         }
