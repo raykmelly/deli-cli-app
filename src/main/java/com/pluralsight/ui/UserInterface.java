@@ -49,6 +49,21 @@ public class UserInterface {
         }
     }
 
+    private String chooseFromList(String title, String[] options) {
+        // Show a numbered list, return the picked option or null if the user picks 0 (done)
+        System.out.println("\n" + title);
+        for (int i = 0; i < options.length; i++) {
+            System.out.println((i + 1) + ".) " + options[i]);
+        }
+        System.out.println("0.) Done");
+
+        int choice = readInt("-> Enter choice: ", 0, options.length);
+        if (choice == 0) {
+            return null;
+        }
+        return options[choice - 1];
+    }
+
     // Methods
     public void homeScreen(){
         // Prompt user for choice
@@ -132,8 +147,13 @@ public class UserInterface {
             String choice = scanner.nextLine().trim();
             // Replace the quote for inches with nothing
             choice = choice.replace("\"","");
-            // Get the raw number (inches you picked)
-            int inches = Integer.parseInt(choice);
+            // Get the raw number (inches you picked), ignore anything that isn't a number
+            int inches = -1;
+            try {
+                inches = Integer.parseInt(choice);
+            } catch (NumberFormatException e) {
+                // Leave inches as -1, no size will match
+            }
             // Find the sandwich size constant with the same picked value
             for (SandwichSize sandwichSize : SandwichSize.values()) {
                 if (sandwichSize.getInches() == inches) {
@@ -150,7 +170,10 @@ public class UserInterface {
         boolean toasted = readYesNo("Do you want your sandwich toasted?");
 
         Sandwich sandwich = new Sandwich(size,bread,toasted);
-        System.out.println(sandwich.getDescription());
+
+        // Prompt user to add toppings, then add the finished sandwich to the order
+        addToppings(sandwich);
+        order.addItem(sandwich);
 
         // Prompt user to add toppings
         //addToppings(sandwich);
@@ -195,10 +218,9 @@ public class UserInterface {
     }
 
     public void cancelOrder(){
-        // Delete order and go back to home screen
+        // Delete order
         System.out.println("\nMessage: Order canceled");
         order.cancelOrder();
-        homeScreen();
     }
 
 }
