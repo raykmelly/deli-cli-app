@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Made the sandwich size picker">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/enums/DrinkSize.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/enums/DrinkSize.java" afterDir="false" />
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters.">
       <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -132,7 +131,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796230474099</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters.">
+      <created>1796230712998</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796230712998</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -147,6 +153,7 @@
     <MESSAGE value="Made Sandwich.java class (unfinished + untested). Started on the addSandwich(); method. Began learning about Enums for best practices. Made &quot;BreadType&quot; enum and new package." />
     <MESSAGE value="Created DrinkSize and SandwichSize enums. Learned about .value() being used from them, and how values can be stored inside an enum (which is a constant)" />
     <MESSAGE value="Made the sandwich size picker" />
-    <option name="LAST_COMMIT_MESSAGE" value="Made the sandwich size picker" />
+    <MESSAGE value="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters." />
+    <option name="LAST_COMMIT_MESSAGE" value="Simplified the Sandwich.java class. Remade constructor, removed addToppings(). Will construct the sandwich in one go, so we don't get getters and setters." />
   </component>
 </project>
