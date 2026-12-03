@@ -19,6 +19,36 @@ public class UserInterface {
         this.scanner = scanner;
     }
 
+    // Helper Methods
+    private int readInt(String prompt, int min, int max) {
+        while (true) {
+            System.out.print(prompt);
+            String input = scanner.nextLine().trim();
+            try {
+                int value = Integer.parseInt(input);
+                if (value >= min && value <= max) {
+                    return value;
+                }
+                System.out.println("Error: enter a number from " + min + " to " + max);
+            } catch (NumberFormatException e) {
+                System.out.println("Error: enter a number from " + min + " to " + max);
+            }
+        }
+    }
+
+    private boolean readYesNo(String prompt) {
+        while (true) {
+            System.out.print(prompt + " (Y/N): ");
+            String input = scanner.nextLine().trim();
+            if (input.equalsIgnoreCase("Y")) {
+                return true;
+            } else if (input.equalsIgnoreCase("N")) {
+                return false;
+            }
+            System.out.println("Error: enter either Y or N");
+        }
+    }
+
     // Methods
     public void homeScreen(){
         // Prompt user for choice
@@ -28,24 +58,13 @@ public class UserInterface {
         System.out.println("0.) Exit");
 
         // Route choice to the possible outcomes and error catch
-        int choice;
-        while (true) {
-            System.out.print("-> Enter choice: ");
-            try {
-                choice = scanner.nextInt();
-                scanner.nextLine();
-                break;
-            } catch (InputMismatchException e) {
-                System.out.println("Error: Invalid input, enter a number");
-                scanner.nextLine();
-            }
-        }
+        int choice = readInt("-> Enter choice: ", 0, 1);
 
         switch (choice){
             case 1 -> orderScreen();
             case 0 -> System.exit(0);
         }
-}
+    }
 
     public void orderScreen(){
         // Prompt user for choice & display current items ordered
@@ -73,18 +92,7 @@ public class UserInterface {
         System.out.println("0.) Cancel order");
 
         // Route choice to the possible outcomes and error catch
-        int choice;
-        while (true) {
-            System.out.print("-> Enter choice: ");
-            try {
-                choice = scanner.nextInt();
-                scanner.nextLine();
-                break;
-            } catch (InputMismatchException e) {
-                System.out.println("Error: Invalid input, enter a number");
-                scanner.nextLine();
-            }
-        }
+        int choice = readInt("-> Enter choice: ", 0, 4);
 
         switch (choice){
             case 1 -> addSandwich();
@@ -139,21 +147,7 @@ public class UserInterface {
         }
 
         // Prompt user if they want sandwich toasted
-        System.out.println("Do you want your sandwich toasted? (Y/N)");
-        String choice = "None";
-        boolean toasted = false;
-        while (choice.equalsIgnoreCase("None")) {
-            System.out.print("-> Enter choice: ");
-            choice = scanner.nextLine();
-            if (choice.equalsIgnoreCase("Y")) {
-                // Chose yes, change toasted to true
-                toasted = true;
-            } else if (!choice.equalsIgnoreCase("N")) {
-                // Didn't choose no, (yes already verified false), error message
-                System.out.println("Error: enter either (Y or N)");
-                choice = "None";
-            }
-        }
+        boolean toasted = readYesNo("Do you want your sandwich toasted?");
 
         Sandwich sandwich = new Sandwich(size,bread,toasted);
         System.out.println(sandwich.getDescription());
