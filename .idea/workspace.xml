@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Removed BLT.java and PhillyCheeseSteak.java (dont have time + im lazy)">
+    <list default="true" id="0acef364-25b1-4aeb-b1cc-8623ea45d1b2" name="Changes" comment="Added README.md and diagram png's">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/enums/SandwichSize.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/enums/SandwichSize.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/ui/UserInterface.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +26,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
   <component name="ProjectId" id="3MphfjVfNB2rzaYSjutzFMbdLV9" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -38,6 +43,11 @@
     &quot;git-widget-placeholder&quot;: &quot;Main&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\raykm\Pluralsight\Capstones\deli-cli-app\docs" />
+    </key>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -355,11 +365,17 @@
       <option name="project" value="LOCAL" />
       <updated>1796329911102</updated>
     </task>
-    <option name="localTasksCounter" value="45" />
+    <task id="LOCAL-00045" summary="Added README.md and diagram png's">
+      <created>1796330783944</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1796330783944</updated>
+    </task>
+    <option name="localTasksCounter" value="46" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Started on Cheese.java, RegularTopping.java, and Meat.java" />
     <MESSAGE value="Removed setters to Topping.java, remade the addTopping(); method to Sandwich.java, made RegularTopping.java just return 0 for price." />
     <MESSAGE value="Made switch case for routing enums from SandwichSize.java to price for Cheese.java" />
     <MESSAGE value="Made Meat.java and Cheese.java getPrice(); methods add on the extra charge if getExtra(); is true (The user wants an extra amount -&gt; check size -&gt; add on top of base price)" />
@@ -384,6 +400,7 @@
     <MESSAGE value="Made addDrink(); addChips(); and checkout();" />
     <MESSAGE value="Had claude make the app look aesthetically pleasing. Underline logic is the same except choosing the bread type isnt a string, its displayed then you choose an int. &#10;&#10;WHATS NEW:&#10;- Display.java (String formatting logic for UserInterface.java. Used for the screens and the home screen)&#10;- UserInterface.java was refactored. Just a large copy and past so the Display.java logic works in it. Surprisingly the code is shorter, but probably because some stuff moved into Display.java (thx clade (you made no mistakes)).&#10;&#10;My logic stays the same, the CLI app looks better." />
     <MESSAGE value="Removed BLT.java and PhillyCheeseSteak.java (dont have time + im lazy)" />
-    <option name="LAST_COMMIT_MESSAGE" value="Removed BLT.java and PhillyCheeseSteak.java (dont have time + im lazy)" />
+    <MESSAGE value="Added README.md and diagram png's" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added README.md and diagram png's" />
   </component>
 </project>

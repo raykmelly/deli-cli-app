@@ -1,0 +1,18 @@
+DELI-cious Receipt
+2026-12-04 09:55:58
+
+12" white sandwich (toasted)
+    - bacon (extra)
+    - swiss
+    - mayo
+    - au jus
+    $15.25
+4" wrap sandwich
+    - steak (extra)
+    $7.00
+sour cream & onion chips
+    $1.50
+medium lemonade
+    $2.50
+
+TOTAL: $26.25

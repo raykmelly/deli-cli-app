@@ -87,6 +87,22 @@ public class UserInterface {
         return options[choice - 1];
     }
 
+    /*
+    [NEW COOL STUFF!]
+    ----------------------------------------------------------------------------------------------------------
+    <T> makes the method generic, so one method can work for any enum without being copied for each one.
+    T is a placeholder for "whatever type gets passed in."
+
+    T is only a convention, short for "Type." You could write <E> or <Item> and it would behave the same.
+    You'll also see it in ArrayList<Topping>, where ArrayList is declared generically, and you supply the type.
+
+    <T> is what lets one method work for any enum type and return that same type,
+    and an ArrayList wouldn't replace it because the method would still need to accept
+     and return "whatever type is in the list," which is exactly what T stands for.
+
+     (Fun fact, it doesn't accept double or int. No primitives. Objects only baby)
+     */
+
     private <T> T chooseFromValues(String title, T[] values, String zeroLabel) {
         // Same as chooseFromList, but for enums. Shows each value's toString(), returns the enum value
         String[] labels = new String[values.length];
